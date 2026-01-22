@@ -1,6 +1,6 @@
 # Financial Application - Event Sourcing & CQRS with .NET 8
 
-This project is a production-ready implementation of a Financial Account system using Domain-Driven Design (DDD), Event Sourcing, and CQRS patterns.
+This project is a production-ready implementation of a Simple Financial Account system using Domain-Driven Design (DDD), Event Sourcing, and CQRS patterns.
 
 ## Features
 - **Event Sourcing**: All state changes are persisted as a sequence of events.
